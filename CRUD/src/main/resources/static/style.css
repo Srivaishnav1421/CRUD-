@@ -1,0 +1,126 @@
+/* --- Global Styles --- */
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+    color: #2d3436;
+}
+
+.container {
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+
+/* --- Card & Container Styling (Glassmorphism) --- */
+.main-card, .container {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 20px;
+    border: none;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+h1, h2 {
+    font-weight: 800;
+    background: linear-gradient(to right, #0061ff, #60efff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 30px;
+    letter-spacing: -1px;
+}
+
+/* --- Table Design --- */
+.table {
+    border-radius: 15px;
+    overflow: hidden;
+    border: none;
+    background: white;
+}
+
+.table thead {
+    background: linear-gradient(45deg, #4b6cb7, #182848);
+    color: white;
+    border: none;
+}
+
+.table thead th {
+    padding: 15px;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    border: none;
+}
+
+.table tbody tr {
+    transition: all 0.3s ease;
+}
+
+.table tbody tr:hover {
+    background-color: #f1f7ff !important;
+    transform: scale(1.01);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* --- Button Styling --- */
+.btn {
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-weight: 600;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 0.5px;
+}
+
+.btn-primary {
+    background: linear-gradient(45deg, #007bff, #00c6ff);
+    border: none;
+}
+
+.btn-success {
+    background: linear-gradient(45deg, #28a745, #a8e063);
+    border: none;
+}
+
+.btn-danger {
+    background: linear-gradient(45deg, #eb3349, #f45c43);
+    border: none;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+/* --- Form Inputs --- */
+.form-control {
+    border-radius: 12px;
+    padding: 12px 15px;
+    border: 2px solid #eee;
+    transition: all 0.3s ease;
+    background: #fdfdfd;
+}
+
+.form-control:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 0.25rem rgba(0, 123, 255, 0.1);
+    background: #fff;
+}
+
+/* --- Labels --- */
+label {
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #4b6cb7;
+}
+
+/* --- Custom Footer --- */
+.footer {
+    margin-top: 50px;
+    padding: 20px;
+    font-size: 0.85rem;
+    color: #7f8c8d;
+    border-top: 1px solid rgba(0,0,0,0.05);
+}
